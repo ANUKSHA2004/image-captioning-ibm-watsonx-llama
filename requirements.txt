@@ -1,0 +1,7 @@
+ibm-watsonx-ai
+langchain
+langchain-ibm
+Pillow
+requests
+python-dotenv
+jupyter
